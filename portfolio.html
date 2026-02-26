@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Portfolio | 1 Heart Productions</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        <img src="images\LOGO.png" alt="1 Heart Productions Logo" class="logo-img" width="57px"/>
+        <span class="logo-text">1 Heart Productions</span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation" id="navToggle">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="siteNav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="categories.html" class="nav-link">Categories</a>
+        <a href="portfolio.html" class="nav-link active">Portfolio</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Our Work</p>
+        <h1>Events we’ve brought to life.</h1>
+        <p class="hero-text">
+          A selection of our talent hunts, corporate nights, and custom events.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid cards-3">
+        <article class="card card-image artist-card" onclick="openArtistMeetup()">
+  <div class="artist-poster"
+       style="background-image:url('images/fg.jpeg')">
+    <span class="artist-title">Artist Meet Up</span>
+  </div>
+  <div class="card-body">
+    <h2>Artist Meet Up</h2>
+    <p>An exclusive artist interaction and showcase event featuring live moments and experiences featuring Artists.</p>
+    <p class="meta-note">Panki Kanpur • Live Event</p>
+  </div>
+
+</article>
+
+  <article class="card card-image artist-card">
+  <div class="artist-poster"
+       style="background-image:url('images/POST.jpg.jpeg')">
+    <span class="artist-title">COMING SOON</span>
+  </div>
+  <div class="card-body">
+    <h2>'Rama Sports Fest  X 1 Heart Productions'- Kanpur ki Awaaz HUNARBAAZ 2026 Multi Campus Auditions</h2>
+    <p>College talent night featuring multi performances. </p>
+    <p class="meta-note">City: Kanpur • Rama University • Audience: 600+</p>
+  </div>
+
+</article>
+
+        <article class="card card-image">
+          <div class="card-image-placeholder">
+            <span>COMING SOON</span>
+          </div>
+          <div class="card-body">
+            <h2>City Lights Talent Fest</h2>
+            <p>Public talent show with curated pre-auditions and a grand finale in an outdoor venue.</p>
+            <p class="meta-note">City: Kanpur • Audience: 3,000+</p>
+          </div>
+        </article>
+
+        <article class="card card-image">
+          <div class="card-image-placeholder">
+            <span>COMING SOON</span>
+          </div>
+          <div class="card-body">
+            <h2>School Superstars</h2>
+            <p>Talent hunt across partner schools with age-wise categories and themed rounds.</p>
+            <p class="meta-note">• Participants: 400+</p>
+          </div>
+        </article>
+
+        <article class="card card-image">
+          <div class="card-image-placeholder">
+            <span>COMING SOON</span>
+          </div>
+          <div class="card-body">
+            <h2>Brand Launch Show</h2>
+            <p>Product launch combined with live talent acts and interactive audience segments.</p>
+            <p class="meta-note">• Format: Launch + Show</p>
+          </div>
+        </article>
+
+        <article class="card card-image">
+          <div class="card-image-placeholder">
+            <span>COMING SOON</span>
+          </div>
+          <div class="card-body">
+            <h2>Open Mic Nights</h2>
+            <p>A recurring series featuring music, comedy, poetry, and special acts.</p>
+            <p class="meta-note">• Format: Open Talent</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container contact-cta">
+        <div>
+          <h2>Want your event on this list?</h2>
+          <p>Let’s plan your next show and make it a highlight in our shared story.</p>
+        </div>
+        <a href="contact.html" class="btn primary large">Start a Project</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="logo footer-logo">
+          <img src="images\LOGO.png" alt="1 Heart Productions Logo" class="logo-img" width="57px" />
+          <span class="logo-text">1 Heart Productions</span>
+        </div>
+        <p class="footer-text">
+          Event organizing firm specializing in talent hunt shows, live performances, and custom concepts.
+        </p>
+      </div>
+      <div class="footer-col">
+        <h4>Pages</h4>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="categories.html">Categories</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Social</h4>
+        <a href="https://wa.me/919170727478?text=Hi%201%20Heart%20Productions%2C%20I%20want%20to%20plan%20an%20event." class="social-link"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+        <a href="https://www.instagram.com/1heart.eventproductions/" class="social-link"><i class="fa-brands fa-instagram"></i> Instagram</a>
+        <a href="https://x.com/1HP001" class="social-link"><i class="fa-brands fa-x-twitter"></i> X </a>
+        <a href="https://www.youtube.com/@The1HeartProductions" class="social-link"><i class="fa-brands fa-youtube"></i> YouTube</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="year"></span> 1 Heart Productions. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- WhatsApp floating button -->
+  <a
+    href="https://wa.me/919170727478?text=Hi%201%20Heart%20Productions%2C%20I%20want%20to%20plan%20an%20event."
+    class="whatsapp-float"
+    target="_blank"
+    rel="noreferrer"
+    aria-label="Chat on WhatsApp"
+  >
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <script src="script.js"></script>
+
+  <script>
+let artistAudio;
+
+function openArtistMeetup() {
+  document.getElementById("artistOverlay").style.display = "block";
+  document.body.style.overflow = "hidden";
+
+  artistAudio = document.getElementById("artistAudio");
+
+  if (!artistAudio) return;
+
+  artistAudio.muted = false;
+  artistAudio.volume = 0;
+  artistAudio.play().catch(() => {});
+
+  let vol = 0;
+  const fadeIn = setInterval(() => {
+    if (vol < 0.4) {
+      vol += 0.05;
+      artistAudio.volume = vol;
+    } else {
+      clearInterval(fadeIn);
+    }
+  }, 120);
+
+  // Reset mute icon
+  const muteBtn = document.querySelector(".artist-mute");
+  if (muteBtn) muteBtn.textContent = "🔊";
+}
+
+function closeArtistMeetup() {
+  document.getElementById("artistOverlay").style.display = "none";
+  document.body.style.overflow = "";
+
+  if (!artistAudio) return;
+
+  let vol = artistAudio.volume;
+  const fadeOut = setInterval(() => {
+    if (vol > 0.05) {
+      vol -= 0.05;
+      artistAudio.volume = vol;
+    } else {
+      artistAudio.pause();
+      artistAudio.currentTime = 0;
+      clearInterval(fadeOut);
+    }
+  }, 120);
+}
+
+function toggleArtistMute() {
+  if (!artistAudio) return;
+
+  artistAudio.muted = !artistAudio.muted;
+
+  const btn = document.querySelector(".artist-mute");
+  btn.textContent = artistAudio.muted ? "🔇" : "🔊";
+}
+</script>
+
+
+<audio id="artistAudio" preload="auto" loop>
+  <source src="images/शहर नाम पूछता है,.mp3" type="audio/mpeg">
+</audio>
+  <!-- Artist Meetup Cinematic Overlay -->
+<div id="artistOverlay" class="artist-overlay">
+  <div class="artist-overlay-content">
+    <button class="artist-close" onclick="closeArtistMeetup()">✕</button>
+    <button class="artist-mute" onclick="toggleArtistMute()" aria-label="Mute music">
+  🔊
+</button>
+
+    <h2>Artist Meet Up</h2>
+    <p class="artist-subtitle">Moments from the event</p>
+
+    <div class="artist-gallery">
+      <!-- Add your 14 images here -->
+       <img src="images/Gemini_Generated_Image_mmvef2mmvef2mmve.png" />
+        <img src="images/f.jpg" />
+       <img src="images/dfdsrf.jpg" />
+       <img src="images/vdvv.jpg" />
+       <img src="images/g.jpg" />
+       <img src="images/sfsrsr.jpg" />
+       <img src="images/scc.jpg" />
+       <img src="images/jffhjg.jpg" />
+      <img src="images/DSC_0922 - Copy.jpg" />
+       <img src="images/kbkdcn.jpg" />
+      <img src="images/a.jpg" />
+      <img src="images/ac.jpg" />
+      <img src="images/ad.jpg" />
+      <img src="images/b.jpg" />
+      <img src="images/c.jpg" />
+      <img src="images/d.jpg" />
+      <img src="images/DSC_0924.jpg" />
+      <img src="images/e.jpg" />
+      <img src="images/f.jpg" />
+      <img src="images/kdfhn.jpg" />
+      <img src="images/ab.jpg" />
+      <img src="images/aa.jpg" />
+      <img src="images/DSC_0984.jpg" />
+    </div>
+  </div>
+</div>
+
+
+<style>
+.artist-card { cursor:pointer; }
+
+.artist-poster {
+  height: 220px;
+  background-size: contain;      /* ✅ show full poster */
+  background-position: center;
+  background-repeat: no-repeat;  /* ✅ no tiling */
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 16px;
+  background-color: #000;        /* cinematic black frame */
+}
+
+
+
+.artist-title {
+  background:rgba(0,0,0,0.6);
+  color:#fff;
+  padding:8px 14px;
+  border-radius:6px;
+  font-weight:600;
+}
+
+.artist-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.92);
+  display: none;
+  z-index: 9999;
+
+  /* ✅ SCROLL ENABLED */
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+
+.artist-overlay-content {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 80px 20px 60px;
+  color: #fff;
+  animation: fadeInScale 0.5s ease;
+}
+
+
+@keyframes fadeInScale {
+  from { opacity:0; transform:scale(0.95); }
+  to { opacity:1; transform:scale(1); }
+}
+
+.artist-close {
+  position:fixed;
+  top:20px;
+  right:30px;
+  background:none;
+  border:none;
+  color:#fff;
+  font-size:28px;
+  cursor:pointer;
+}
+
+.artist-gallery {
+  margin-top: 30px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+
+.artist-gallery img {
+  width:100%;
+  border-radius:10px;
+  object-fit:cover;
+}
+
+.artist-mute {
+  position: fixed;
+  top: 20px;
+  right: 80px;
+
+  background: rgba(0, 0, 0, 0.6);
+  border: 1px solid rgba(255,255,255,0.4);
+
+  color: #fff;
+  font-size: 20px;
+  padding: 10px 14px;
+
+  border-radius: 50%;
+  cursor: pointer;
+  z-index: 10001;
+
+  box-shadow: 0 8px 24px rgba(0,0,0,0.6);
+  backdrop-filter: blur(6px);
+
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+.artist-mute:hover {
+  background: rgba(0,0,0,0.8);
+  transform: scale(1.1);
+}
+
+
+
+body {
+  overscroll-behavior: none;
+}
+
+</style>
+
+<script>
+const artistAudio = document.getElementById("artistAudio");
+
+function openArtistMeetup() {
+  document.getElementById("artistOverlay").style.display = "block";
+  document.body.style.overflow = "hidden";
+
+  // Play background music
+  artistAudio.volume = 0;
+  artistAudio.play().catch(() => {});
+
+  // Smooth fade-in
+  let vol = 0;
+  const fadeIn = setInterval(() => {
+    if (vol < 0.4) {
+      vol += 0.05;
+      artistAudio.volume = vol;
+    } else {
+      clearInterval(fadeIn);
+    }
+  }, 120);
+}
+
+function closeArtistMeetup() {
+  document.getElementById("artistOverlay").style.display = "none";
+  document.body.style.overflow = "";
+
+  // Fade out music
+  let vol = artistAudio.volume;
+  const fadeOut = setInterval(() => {
+    if (vol > 0.05) {
+      vol -= 0.05;
+      artistAudio.volume = vol;
+    } else {
+      artistAudio.pause();
+      artistAudio.currentTime = 0;
+      clearInterval(fadeOut);
+    }
+  }, 120);
+}
+</script>
+
+
+</body>
+</html>

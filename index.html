@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>1 Heart Productions | Talent Hunt & Events</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="1 Heart Productions - Talent hunt shows and event organizing firm in Kanpur." />
+  <meta name="google-site-verification" content="_NamVCP4hLsvrgJfBmH5KPyiVrMZbOkEKtu1JZcFMSU" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        <img src="images\LOGO.png" alt="1 Heart Productions Logo" class="logo-img" width="57px"/>
+        <span class="logo-text">1 Heart Productions</span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation" id="navToggle">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="siteNav">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="categories.html" class="nav-link">Categories</a>
+        <a href="portfolio.html" class="nav-link">Portfolio</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero hero-slider">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Talent Hunt • Live Events • Productions</p>
+          <h1>'1 Heart Productions' X 'Wedsbaba' presents 'BRIJ KI HOLI 2026'</h1>
+          <p class="hero-text">
+            1 Heart Productions is your partner for curated events, talent hunt shows, live performances, and
+            brand experiences that stay with your audience long even after the lights go out.
+          </p>
+
+          <h3>1st MARCH 2026 •   12PM - 6PM  • Ashoka Palace • Barasirohi Kalyanpur Kanpur</h3>
+
+          <div class="hero-actions">
+            <button class="btn primary" onclick="openPassModal()">
+  Register for Passes/Tickets
+</button>
+            <a href="portfolio.html" class="btn primary">View Past Events</a>
+          </div>
+          <div class="hero-meta">
+            <div>
+              <span class="meta-label">1+ years</span>
+              <span class="meta-value">Event experience</span>
+            </div>
+            <div>
+              <span class="meta-label">1+ shows</span>
+              <span class="meta-value">Across categories</span>
+            </div>
+            <div>
+              <span class="meta-label">Kanpur</span>
+              <span class="meta-value">Based, Available Nation wide</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-card poster-glass">
+  <div class="poster-overlay">
+    <p class="card-label">Next Reality Talent Show</p>
+    <h2 class="card-title">KANPUR KI AWAAZ HUNARBAAZ 2026</h2>
+
+    <p class="card-text">
+      Singing • Dance • Acting • Special Acts  
+      Limited slots, curated judges, live audience.
+    </p>
+
+    <ul class="card-list">
+      <li>In Production..</li>
+      <li>Custom stage setup</li>
+      <li>Professional sound & lights</li>
+      <li>Social media coverage</li>
+    </ul>
+
+    <a href="contact.html" class="btn small fullwidth">Register for Participation/Sponsership</a>
+  </div>
+</div>
+
+      </div>
+    </section>
+
+    <!-- Categories Preview -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>What we organize</h2>
+          <p>From intimate showcases to large-scale talent hunts, we’ve got you covered.</p>
+        </div>
+        <div class="grid cards-3">
+          <article class="card card-image">
+            <div class="card-image-placeholder">
+              <span>Talent Hunt Shows</span>
+            </div>
+            <p>Complete end-to-end management for school, college, and corporate talent hunts.</p>
+            <ul class="tag-list">
+              <li>Auditions</li>
+              <li>Stage Production</li>
+              <li>Judging Panel</li>
+            </ul>
+          </article>
+          <article class="card card-image">
+            <div class="card-image-placeholder">
+              <span>Talent Hunt Shows</span>
+            </div>
+            <h3>Corporate & Brand Events</h3>
+            <p>Engaging formats that connect your brand with real talent and real audiences.</p>
+            <ul class="tag-list">
+              <li>Launch Events</li>
+              <li>Employee Talent Nights</li>
+              <li>Brand Activations</li>
+            </ul>
+          </article>
+           <article class="card card-image">
+            <div class="card-image-placeholder">
+              <span>Custom concepts</span>
+            </div>
+            <p>We design unique event concepts tailored to your audience and objectives.</p>
+            <ul class="tag-list">
+              <li>Themed Nights</li>
+              <li>Reality Show Formats</li>
+              <li>Workshops & Masterclasses</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="section-footer">
+          <a href="categories.html" class="link-arrow">Explore all categories →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Preview -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>Signature shows & highlights</h2>
+          <p>A glimpse into some of the experiences curated by 1 Heart Productions.</p>
+        </div>
+        <div class="grid cards-3">
+          <article class="card card-image">
+            <div class="card-image-placeholder">
+              <span>College Talent Hunt</span>
+            </div>
+            <div class="card-body">
+              <h3>Campus Star Search</h3>
+              <p>Multi-round talent hunt spanning 8 colleges with grand finale production.</p>
+            </div>
+          </article>
+          <article class="card card-image">
+            <div class="card-image-placeholder">
+              <span>Corporate Talent Night</span>
+            </div>
+            <div class="card-body">
+              <h3>Office Got Talent</h3>
+              <p>Employee-focused show with live band, stand-up, and team performances.</p>
+            </div>
+          </article>
+          <article class="card card-image">
+            <div class="card-image-placeholder">
+              <span>Citywide Show</span>
+            </div>
+            <div class="card-body">
+              <h3>City Lights Talent Fest</h3>
+              <p>Open-to-public hunt attracting top local acts and packed audiences.</p>
+            </div>
+          </article>
+        </div>
+        <div class="section-footer">
+          <a href="portfolio.html" class="link-arrow">View full portfolio →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact CTA -->
+    <section class="section">
+      <div class="container contact-cta">
+        <div>
+          <h2>Planning a talent show or event?</h2>
+          <p>Tell us your idea and we’ll shape it into a smooth, impactful experience.</p>
+        </div>
+        <a href="contact.html" class="btn primary large">Let’s Talk</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="logo footer-logo">
+          <img src="images\LOGO.png" alt="1 Heart Productions Logo" class="logo-img" width="57px" />
+          <span class="logo-text">1 Heart Productions</span>
+        </div>
+        <p class="footer-text">
+          Event organizing firm specializing in talent hunt shows, live performances, and custom concepts.
+        </p>
+      </div>
+      <div class="footer-col">
+        <h4>Pages</h4>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="categories.html">Categories</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Social</h4>
+        <a href="https://wa.me/919170727478?text=Hi%201%20Heart%20Productions%2C%20I%20want%20to%20plan%20an%20event." class="social-link"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+        <a href="https://www.instagram.com/1heart.eventproductions/" class="social-link"><i class="fa-brands fa-instagram"></i> Instagram</a>
+        <a href="https://x.com/1HP001" class="social-link"><i class="fa-brands fa-x-twitter"></i> X </a>
+        <a href="https://www.youtube.com/@The1HeartProductions" class="social-link"><i class="fa-brands fa-youtube"></i> YouTube</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="year"></span> 1Heart Productions. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- WhatsApp floating button -->
+  <a
+    href="https://wa.me/919170727478?text=Hi%201%20Heart%20Productions%2C%20I%20want%20to%20plan%20an%20event."
+    class="whatsapp-float"
+    target="_blank"
+    rel="noreferrer"
+    aria-label="Chat on WhatsApp"
+  >
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <script src="script.js"></script>
+
+
+  <!-- Holi Pass Booking Modal -->
+<div id="passModal" class="pass-modal">
+  <div class="pass-modal-content">
+    <button class="pass-close" onclick="closePassModal()">✕</button>
+
+    <h2>Holi Event Pass Booking</h2>
+
+    <form id="passForm">
+       <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required />
+            </div>
+      
+
+       <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required />
+            </div>
+
+      <div class="form-group">
+              <label for="phone">Mobile Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="+91-XXXXXXXXXX" />
+            </div>
+
+      <div class="form-group">
+        <label>Select Pass</label>
+        <select id="passType" name="passType" required>
+          <option value="">Select Pass Type</option>
+          <option value="General - ₹199">Single Pass - ₹149</option>
+          <option value="Couple - ₹299">Couple Pass - ₹249</option>
+        </select>
+      </div>
+
+      <button type="submit" class="btn primary fullwidth">
+        Submit Pass Details
+      </button>
+    </form>
+  </div>
+</div>
+
+
+<style>
+
+/* ===== HERO BACKGROUND RESPONSIVE FIX ===== */
+
+.hero.hero-slider {
+  position: relative;
+  min-height: 100vh;
+  background-size: cover !important;
+  background-position: center center !important;
+  background-repeat: no-repeat !important;
+}
+
+/* Mobile focal control */
+@media (max-width: 768px) {
+
+  .hero.hero-slider {
+    min-height: 90vh;
+    background-position: center top !important;
+  }
+
+}
+.pass-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.85);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.pass-modal-content {
+  background: #0d1b2a;
+  padding: 30px;
+  width: 90%;
+  max-width: 420px;
+  border-radius: 16px;
+  color: #fff;
+  position: relative;
+  animation: fadeInScale 0.4s ease;
+}
+
+.pass-close {
+  position: absolute;
+  top: 15px;
+  right: 18px;
+  background: none;
+  border: none;
+  font-size: 22px;
+  color: #fff;
+  cursor: pointer;
+}
+
+</style>
+</body>
+</html>
